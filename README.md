@@ -11,7 +11,7 @@
 
 ---
 
-# Paso 1: Selección de la Aplicación y Definición del Alcance
+# Selección de la Aplicación y Definición del Alcance
 
 ## Aplicación seleccionada
 
@@ -83,7 +83,7 @@ A continuación se presenta la pantalla principal de la aplicación:
 
 ---
 
-# Paso 2: Configuración del Entorno de Documentación
+# Configuración del Entorno de Documentación
 
 ## Estructura del repositorio
 
@@ -94,3 +94,55 @@ Rozo-post1-u2/
 ├── reporte_auditoria.md # Análisis detallado de hallazgos
 ├── checklist_heuristico.md # Tabla de evaluación heurística
 └── evidencias/ # Capturas de pantalla de la app
+
+---
+
+# Descripción del Proyecto
+
+Este proyecto consiste en la realización de una auditoría heurística sobre la aplicación Nequi, con el objetivo de evaluar su usabilidad a partir de las 10 heurísticas de Nielsen.
+
+Se analizaron tres flujos principales dentro de la aplicación:
+
+- Registro de usuario
+- Envío de dinero
+- Consulta de movimientos
+
+A partir de este análisis, se identificaron hallazgos relacionados con la experiencia de usuario, los cuales fueron documentados, evaluados y priorizados según su nivel de impacto.
+
+---
+
+# Objetivo
+
+Evaluar la experiencia de usuario de la aplicación Nequi para:
+
+- Identificar problemas de usabilidad
+- Analizar la interacción del usuario con la interfaz
+- Proponer mejoras concretas
+- Aplicar correctamente el método de evaluación heurística
+
+---
+
+# Evidencias
+
+las evidencias del análisis se encuentran en la carpeta /evidencias/.
+
+Cada captura corresponde a un hallazgo identificado dentro de los flujos evaluados. Estas imágenes respaldan los problemas descritos en el archivo checklist_heuristico.md.
+
+---
+
+# Resultados
+
+Se identificaron un total de 10 hallazgos de usabilidad, los cuales fueron clasificados según su severidad.
+
+Los principales problemas encontrados están relacionados con:
+
+- Falta de optimización en algunos procesos
+- Oportunidades de mejora en la retroalimentación al usuario
+- Limitaciones en la eficiencia para usuarios frecuentes
+
+Aún así la aplicación presenta una experiencia general sólida, minimalista y bien estructurada.
+
+# Conclusiones
+
+La app Nequi cumple en su gran medida con los principales principios de usabilidad, ofreciendo unas vistas en su interfaz claras, sencillas e intuitivas.
+Sin embargo se presentaron algunas oportunidades de mejora en los aspectos como eficiencia de uso, retroalimentación en las acciones clave y personalización en la experiencia, lo cual permiten optimizar aún mas la experiencia y satisfacción del usuario en todos los contextos, especialmente para quienes la usan con mayor frecuencia.
